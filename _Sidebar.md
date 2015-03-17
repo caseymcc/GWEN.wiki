@@ -1,5 +1,5 @@
 * [Home](https://github.com/caseymcc/GWEN/wiki)
+* [Building](https://github.com/caseymcc/GWEN/wiki/Building)
 * [Getting Started](https://github.com/caseymcc/GWEN/wiki/Getting-Started)
-  * [Building](https://github.com/caseymcc/GWEN/wiki/Building)
   * [Events](https://github.com/caseymcc/GWEN/wiki/Events)
-* [CustomRenderer](https://github.com/caseymcc/GWEN/wiki/CustomRenderer)
+  * [CustomRenderer](https://github.com/caseymcc/GWEN/wiki/CustomRenderer)
