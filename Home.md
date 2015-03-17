@@ -20,4 +20,5 @@ Here's what GWEN might look like in use:
 * Easy to integrate (comes with renderers for Windows GDI, Allegro, OpenGL, Direct2D, DirectX and SFML)
 * Totally portable & cross platform
 * Doesn't need RTTI
+
 _Released under a "do whatever you want" MIT license._
