@@ -1,7 +1,7 @@
-**What is GWEN**
+## What is GWEN
 A simple GUI system aimed at games.
 
-**What does it look like?**
+## What does it look like?
 Like this by default
 
 The skin is a single texture - easy to edit. Even the text colours are defined in the texture - by reading the colour of the pixels at the bottom. This is the default texture:
