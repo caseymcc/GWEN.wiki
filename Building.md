@@ -14,6 +14,6 @@ premake4 [action]
 
 It should make a new folder with your OS name. Open that folder and inside should be a project for your compiler. Simple.
 
-Visual Studio 2013 may require [premake v5] http://premake.bitbucket.org/download.html#v5
+**Visual Studio 2013 may require [premake v5](http://premake.bitbucket.org/download.html#v5)**
 ## Compiling
 Just compile as normal. Libraries are compiled to gwen/lib/os/compiler/ and binaries are compiled to gwen/bin/
